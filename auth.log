@@ -1,0 +1,15 @@
+Dec 11 08:10:01 server-core sshd[1041]: Accepted password for alice from 192.168.1.15 port 51220 ssh2
+Dec 11 08:10:02 server-core sshd[1041]: pam_unix(sshd:session): session opened for user alice by (uid=0)
+Dec 11 08:12:01 server-core sshd[1055]: Failed password for invalid user admin from 203.0.113.77 port 40122 ssh2
+Dec 11 08:12:05 server-core sshd[1055]: Failed password for invalid user admin from 203.0.113.77 port 40122 ssh2
+Dec 11 08:12:09 server-core sshd[1055]: Failed password for invalid user admin from 203.0.113.77 port 40122 ssh2
+Dec 11 08:12:14 server-core sshd[1058]: Failed password for invalid user test from 203.0.113.77 port 40130 ssh2
+Dec 11 08:12:20 server-core sshd[1060]: Failed password for root from 203.0.113.77 port 40144 ssh2
+Dec 11 08:12:26 server-core sshd[1060]: Failed password for root from 203.0.113.77 port 40144 ssh2
+Dec 11 08:13:02 server-core sshd[1071]: Failed password for invalid user oracle from 198.51.100.23 port 51002 ssh2
+Dec 11 08:13:07 server-core sshd[1071]: Failed password for invalid user oracle from 198.51.100.23 port 51002 ssh2
+Dec 11 08:13:15 server-core sshd[1074]: Failed password for postgres from 198.51.100.23 port 51018 ssh2
+Dec 11 08:14:01 server-core sshd[1080]: Failed password for alice from 192.168.1.15 port 51310 ssh2
+Dec 11 08:14:20 server-core sshd[1082]: Accepted password for alice from 192.168.1.15 port 51322 ssh2
+Dec 11 08:15:00 server-core sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Dec 11 08:20:10 server-core sshd[1041]: pam_unix(sshd:session): session closed for user alice
