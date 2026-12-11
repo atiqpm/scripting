@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hamdard-university-logo.png" alt="Hamdard University Logo" width="220">
+  <img src="https://admission.hamdard.edu.pk/public/img/logo-top.png" alt="Hamdard University Logo" width="220">
 </p>
 
 <h1 align="center">Hamdard University</h1>
@@ -168,8 +168,6 @@ use only Python's built-in modules: `hashlib`, `re`, and `collections`.
 
 ```text
 scripting/
-├── assets/
-│   └── hamdard-university-logo.png  <- Hamdard University logo
 ├── README.md                        <- You are reading this file
 ├── GUIDE.md                         <- Very detailed, line-by-line guide
 ├── auth.log                         <- Synthetic practice log file
